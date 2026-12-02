@@ -1,0 +1,19 @@
+PhishIntelix Source-Available License
+
+Copyright (c) 2026 Jagadish Ray. All rights reserved.
+
+Permission is granted to view, read, and study the source code in this
+repository for personal, educational, and security-review purposes, and to run
+it locally for non-commercial evaluation.
+
+The following require the prior written permission of the copyright holder:
+  - redistributing or republishing this code or modified versions of it
+  - using this code or any part of it in a commercial product or service
+  - presenting this work, or substantial parts of it, as your own
+
+This software is provided "as is", without warranty of any kind, express or
+implied. The author is not liable for any damages arising from its use.
+PhishIntelix is a detection aid and does not guarantee that any URL or email
+is safe or malicious.
+
+Contact: phishintelix@gmail.com
