@@ -22,5 +22,4 @@ GITHUB_URL     = 'https://github.com/jagadish-ray'
 LINKEDIN_URL   = 'https://www.linkedin.com/in/jagadish-ray-6536a5290/'
 COPYRIGHT_YEAR = '2026'
 
-# ── Admin ──
-ADMIN_PASSWORD = os.environ.get('ADMIN_PASSWORD', 'PhishIntelix@2026')
+
