@@ -1,6 +1,11 @@
 <div align="center">
 
-# 🛡️ PhishIntelix
+<table align="center">
+  <tr>
+    <td><img src="static/logo.png" alt="PhishIntelix logo" width="80"></td>
+    <td><h1>PhishIntelix</h1></td>
+  </tr>
+</table>
 
 **Detect · Analyze · Protect**
 
