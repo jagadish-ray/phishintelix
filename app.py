@@ -57,7 +57,7 @@ app = Flask(__name__)
 model = joblib.load('model.pkl')
 
 # ── VirusTotal API key ──
-VT_API_KEY = 'a849945235ec9cf73fe3b498b8127a8f3d957fcd0c731179992bf184776748a1'
+VT_API_KEY = os.environ.get('VT_API_KEY', '')
 
 # ── Stats + History ──
 import json, threading
