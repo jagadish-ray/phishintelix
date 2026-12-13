@@ -46,19 +46,7 @@ p{color:#cbd5e1;margin-bottom:16px;font-size:15px}
 .pattern-card h4{font-size:14px;font-weight:600;margin-bottom:6px;color:var(--amber)}
 .pattern-card p{font-size:13px;color:var(--dim);margin:0}
 
-  h1{font-size:22px !important}
-  h2{font-size:18px}
-  p,li{font-size:14px}
-  .code{font-size:11px;padding:10px 12px;overflow-x:auto;word-break:break-all;white-space:pre-wrap}
-  .result-table{display:block;overflow-x:auto}
-  .result-table th,.result-table td{padding:7px 10px;font-size:12px;white-space:normal;word-break:break-word}
-  .highlight,.tip,.warn{padding:12px 14px;font-size:13px}
-  .flag-cards,.flag-card{gap:10px}
-  .flag-card{padding:14px}
-  .pattern-grid{grid-template-columns:1fr}
-  .blog-card,.check-card{min-width:100%}
-}
-footer{text-align:center;padding:32px;border-top:1px solid var(--border);color:var(--dim);font-size:13px}
+footer{display:block;width:100%;text-align:center;padding:20px 16px;margin-top:40px;border-top:1px solid var(--border);color:var(--dim);font-size:11px;letter-spacing:.02em}
 
 @media(max-width:600px){
   body{font-size:14px}
@@ -113,7 +101,7 @@ footer{text-align:center;padding:32px;border-top:1px solid var(--border);color:v
   <div class="mobile-close" onclick="closeMobileMenu()">✕</div>
   <a href="/" onclick="closeMobileMenu()">🔍 URL Scanner</a>
   <a href="/email-scanner" onclick="closeMobileMenu()">📧 Email Scanner</a>
-  <a href="/history" onclick="closeMobileMenu()">📋 History</a>
+  
   <a href="/about" onclick="closeMobileMenu()">ℹ️ About</a>
   <a href="/#blog" onclick="closeMobileMenu()">📰 Blog</a>
 </div>
@@ -209,7 +197,7 @@ PayPal Security Team
   </div>
 
 </div>
-<footer>© 2026 PhishIntelix · AI-Powered Phishing Detection · <a href="/">Back to Scanner</a></footer>
+<footer>© 2026 PhishIntelix · AI-Powered Email Analysis · Built for Cybersecurity Awareness</footer>
 <script>
 function openMobileMenu(){document.getElementById('mobileMenu').classList.add('open');document.body.style.overflow='hidden';}
 function closeMobileMenu(){document.getElementById('mobileMenu').classList.remove('open');document.body.style.overflow='';}
